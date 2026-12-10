@@ -1,0 +1,6 @@
+clip: 01_boss1.wav
+  1 wake word   : HIT  -> "flashlight on"
+  2 voice gate  : score 0.922 (threshold 0.72) -> BOSS
+  3 command     : TORCH_ON 
+  4 action      : CameraManager.setTorchEnabled(true)
+result: EXECUTED
