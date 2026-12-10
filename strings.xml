@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Boss Voice</string>
+    <string name="enroll">1. Register my voice (3 samples)</string>
+    <string name="perms">2. Grant permissions</string>
+    <string name="start">3. Start listening</string>
+    <string name="stop">Stop listening</string>
+    <string name="admin">Allow screen lock (device admin)</string>
+    <string name="status_idle">Not enrolled. Record 3 samples of your voice.</string>
+</resources>
