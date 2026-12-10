@@ -1,0 +1,1 @@
+-keep class com.bossvoice.assistant.** { *; }
